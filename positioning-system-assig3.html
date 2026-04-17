@@ -1,0 +1,45 @@
+<!-- Assignment 3
+ Create a page with long content.
+
+Make a header:
+
+height: 60px
+
+position: fixed
+
+Add padding to body so content does not hide under header.
+
+Why is padding needed?
+-->
+
+
+    <!DOCTYPE html>
+<html>
+    <head>
+        <title>Positioning System Assignment 3</title>
+        <style>
+            body{
+                padding:60px;
+            }
+            .header{
+                position:fixed;
+                height:60px;
+                background-color: lightblue;
+                top: 0;
+                left: 0;
+                width: 100%;
+            }
+        </style>
+    </head>
+    <body>
+        <div class="header">This is a header</div>
+        <div style="height:1000px;">
+            This is the content of the page. It is long enough to require scrolling.
+        </div>
+    </body>
+    </html>
+
+    <!-- correction -->
+    <!--excellent work! Just a small note: you can also use margin-top on the content instead of padding on the body to achieve the same effect. The reason padding is needed is that when you use position: fixed, the element is removed from the normal flow of the document, which means it does not take up any space. As a result, the content that follows it will be positioned as if the header does not exist, causing it to be hidden behind the header. By adding padding to the body (or margin to the content), you create space for the header, ensuring that the content is visible and not hidden underneath it.
+    my observation: everything still work fine regardless of the tag used.
+    -->

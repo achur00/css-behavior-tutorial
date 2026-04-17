@@ -1,0 +1,75 @@
+<!-- Assignment 2
+ 
+Create 3 boxes:
+
+One inline
+
+One block
+
+One inline-block
+
+Try:
+
+Setting width
+
+Setting height
+
+Adding margin-->
+
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Display Property Assignment 2</title>
+        <style>
+            .inline{
+                display:inline;
+                width:100;
+                background:grey;
+                margin-bottom: 10px;
+            }
+            .block{
+                display:block;
+                width:100px;
+                background:lightblue;
+                margin-bottom: 10px;
+            }
+            .inline-block{
+                display:inline-block;
+                width:1000px;
+                height: 100px;
+                background:lightgreen;
+                margin-bottom: 10px;
+            }
+            
+        </style>
+    </head>
+    <body>
+        <span class="inline">Inline Element</span>
+        <div class="block">Block Element</div>
+        <div class="inline-block">Inline-Block Element</div>
+
+        <!-- correction -->
+        <!-- <span class="inline">Inline</span>
+        <span class="block">Block</span>
+        <span class="inline-block">Inline-Block</span> -->
+
+    </body>
+    </html>
+
+
+    <!-- correction
+     You made a subtle mistake.
+     ⚠ Problem: 
+      You used: <div class="inline">Inline Element</div>
+     
+      div is naturally a block element.So even though you changed display, you didn’t really see full inline behavior because:
+
+    div still forces line breaks before/after
+
+    Better test:Better test:
+    <span class="inline">Inline</span>
+    <span class="block">Block</span>
+    <span class="inline-block">Inline-Block</span>
+    
+    my observation: everything still work fine regardles of the tag used.
+    -->

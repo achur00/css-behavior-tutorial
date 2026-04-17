@@ -1,0 +1,49 @@
+<!-- Dispaly Property(critical for layout) 
+
+ //block takes full width and starts on a new line and can set width/height
+ display:block
+ //takes content width, dont start on a new line and cannot set width/height
+ display:inline
+ //like inline but can set width/height
+ display:inline-block
+ // element is not displayed and takes no space
+ display:none
+
+ see the following example to understand the difference between block and inline elements
+ -->
+
+ <!DOCTYPE html>
+    <html>
+    <head>
+        <title>Display Property Demo</title>
+        <style>
+            .block {
+                display: block;
+                background-color: lightblue;
+                width: 200px;
+                
+            }
+            .inline {
+                display: inline;
+                background-color: lightgreen;
+                width: 200px; /* This will not work for inline elements */
+                 /* This will not work for inline elements */
+            }
+            .inline-block {
+                    display: inline-block;
+                    background-color: lightcoral;
+                    width: 200px;
+                
+            }
+            .none {
+                display: none;
+            }
+        </style>
+    </head>
+    <body>
+        <div class="block">Block Element</div>
+        <div class="inline">Inline Element</div>
+        <div class="inline-block">Inline-Block Element</div>
+        <div class="none">None Element</div>
+    </body>
+    </html>

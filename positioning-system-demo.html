@@ -1,0 +1,59 @@
+<!-- Positioning System (Foundation for Topbars)
+ 
+position:static; (default)
+//moves element relative to itself
+position:relative;
+//remove element from normal flow and position it relative to nearest positioned ancestor(parent with position relative, absolute or fixed)
+position:absolute;
+//Sticks to viewport. It is removed from normal flow and positioned relative to the viewport, which means it always stays in the same place even if the page is scrolled.
+position:fixed;
+//hybrid between relative and fixed. It behaves like relative until it reaches a defined scroll position, then it sticks to that position like fixed. It is positioned relative to its nearest scrolling ancestor, which could be the viewport or a parent element with overflow set to scroll or auto.
+position:sticky; (not supported in all browsers)
+
+-->
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Positioning System Demo</title>
+        <style>
+          .static {
+            position:static;
+            background-color: lightblue;
+            top:20px;
+            left:20px;
+          }
+            .relative {
+                position:relative;
+                background-color: lightgreen;
+                top:30px;
+                left:100px;
+            }
+            .absolute {
+                position:absolute;
+                background-color: lightcoral;
+                top:20px;
+                left:50px;
+            }
+            .fixed {
+                position:fixed;
+                background-color: lightyellow;
+                top:20px;
+                left:20px;
+            }
+            .sticky {
+                position:sticky;
+                background-color: lightgray;
+                top:0;
+            }   
+        </style>
+    </head>
+    <body>
+        <div class="static">Static Position</div>
+        <div class="relative">Relative Position</div>
+        <div class="absolute">Absolute Position</div>
+        <div class="fixed">Fixed Position</div>
+        <div class="sticky">Sticky Position</div>
+         <!-- scroll down to see the effect of sticky position -->
+         <div style="height: 1000px;"></div>
+    </body>
+    </html>

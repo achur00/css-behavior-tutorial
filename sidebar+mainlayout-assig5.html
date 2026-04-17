@@ -1,0 +1,104 @@
+<!-- Assignment 5
+  Fixed topbar
+
+Sidebar
+
+Main area
+
+Add 3 cards inside main using flex
+
+Add spacing using gap
+
+Add hover effect to sidebar items
+
+Make sidebar scrollable if content is long
+
+Extra:
+Make sidebar collapsible (reduce width to 80px).
+
+-->
+
+
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Sidebar + Main Layout - Assignment 5</title>
+        <style>
+            *{
+                box-sizing:border-box;
+            }
+            .topbar {
+                display:flex;
+                justify-content:space-between;
+                align-items: center;
+                background:lightblue;
+                padding:20px;
+            }
+            .logo {
+                padding-right:10px;
+            }
+            .menu {
+                display:flex;
+                /* justify-content: flex-start; */
+                gap:20px;
+                /* width: 100%; */
+            }
+             .profile {
+               display:flex;
+               justify-content: flex-end;   
+               /* width:100%; */
+                margin-left: auto;             
+            }
+            .layout {
+                display:flex;
+                height: calc(100vh - 60px); /* assuming we have a header of 60px height */
+            }
+            .sidebar{
+                background:lightgray;
+                padding:20px;
+                width:200px;
+            }
+            .sidebar p:hover {
+                color:rgb(10, 126, 250);
+             
+            }
+            .content-area {
+                flex: 1;
+                display:flex;
+                gap:20px;
+                padding:20px;
+            }
+          
+            .card{
+                background-color: aquamarine;
+                height: 300px;
+                width: 300px;      
+            }
+        </style>
+    </head>
+
+
+    <!-- <body> -->
+         <header class="topbar">
+            <div class="logo">logo</div>
+            <nav class="menu">
+                <a href="#">Notification</a>
+            </nav>
+            <nav class="profile"><a href="#">Profile</a></nav>
+     </header>
+        <div class="layout">
+            <div class="sidebar">
+                <p>Dashboard</p>
+                <p>Reports</p>
+                <p>Settings</p>
+                <!-- dont now how to make scrollable if content is long -->
+            </div>
+            <div class="content-area">
+                <div class="card">Card 1</div>
+                <div class="card">Card 2</div>
+                <div class="card">Card 3</div>
+            </div>
+        </div>
+        
+    </body>
+</html>

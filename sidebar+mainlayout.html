@@ -1,0 +1,44 @@
+<!-- Create Sidebar + Main Layout (Using Flex)
+ 
+Create a sidebar and main content area using flexbox.
+-->
+
+<!DOCTYPE html>
+<html>
+    <header>
+        <title>Sidebar + Main Layout</title>
+        <style>
+            .layout {
+                display: flex;
+                height: calc(100vh - 40px); /* assuming we have a header of 40px height, we can use calc to set the height of the layout to fill the remaining viewport height */
+                }
+
+                .sidebar {
+                width: 250px;
+                background: #eee;
+                padding: 20px;
+                }
+
+                .main {
+                    /* flex: 1 means take up the remaining space */
+                    /* this is extremely useful for responsive layouts */
+                    flex: 1;
+                    padding: 20px;
+                    }
+        </style>
+    </header>
+    <body>
+        <div class="layout">
+            <aside class="sidebar">
+                <p>Dashboard</p>
+                <p>Reports</p>
+                <p>Settings</p>
+            </aside>
+
+            <main class="main">
+                Main Content Area
+            </main>
+        </div>
+
+    </body>
+</html>

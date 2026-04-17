@@ -1,0 +1,32 @@
+<html>
+    <head>
+        <title>Box Model Demo</title>
+        <style>
+            *{
+                /* without box-sizing */
+                 /* width= content only */
+                 /* padding+border are added outside */
+                /* with box-sizing */
+                 /* width= content + padding + border */
+                 /* padding+border are included inside */
+                /* Always use IT: industry standard */
+                box-sizing: border-box;
+            }
+            .box {
+                /* Box Model Properties */
+                    /* content width */
+                    width: 300px;
+                    /* background color */
+                    background-color: lightblue;
+                    border: 5px solid blue;
+                    /* space inside the box */
+                    padding: 20px;
+                    /* space outside the box */
+                    margin: 30px;
+                }
+        </style>
+    </head>
+    <body>
+        <div class="box">Hello Dashboard</div>
+    </body>
+</html>

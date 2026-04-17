@@ -1,0 +1,105 @@
+<!-- Assignment 4 
+ Modify topbar:
+
+Move menu to left beside logo.
+
+Keep profile on right.
+
+Add hover effect on menu items.
+
+Hint:
+You may need another wrapper div.
+-->
+
+
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Flexbox Fundamental-Assignment 4</title>
+        <style> 
+            .topbar {
+                display:flex;
+                background:lightblue;
+                justify-content:flex-start;
+                align-items:center;
+                padding:20px; 
+            }
+            .logo{
+                padding-right:10px;
+            }
+            .menu {
+                display:flex;
+                gap:20px;
+            }
+            /* .menu  :hover {
+                color: red;
+            } */
+                .menu a:hover {
+                    color: red;
+                }
+            .profile {
+               display:flex;
+               justify-content: flex-end;   
+               /* width:100%; */
+                margin-left: auto;             
+            }
+            .profile a:hover {
+                color: red;
+            }
+        </style>
+    </head>
+        <!-- <div class="topbar">
+            <div class="logo">Logo</div>
+            <nav class="menu">
+                <a href="#">Home</a>
+                <a href="#">Settings</a>
+            </nav>
+            <div class="profile"><a href="#">User</a></div>
+        </div> -->
+      
+    <!-- </head> -->
+    <body>
+         <div class="topbar">
+            <div class="logo">Logo</div>
+            <nav class="menu">
+                <a href="#">Home</a>
+                <a href="#">Settings</a>
+            </nav>
+            <div class="profile"><a href="#">User</a></div>
+        </div>
+    </body>
+</html>
+
+<!-- corection
+ ❌ Mistake 1 — HTML Inside <head>
+    You placed:
+     <div class="topbar">
+        inside the <head> section. The <head> is meant for metadata, styles, and scripts, not for actual content that should be displayed on the page.
+
+ ❌ Mistake 2 — Profile Alignment Logic
+ You did:
+  .profile {
+            width: 100%;
+          }
+    This makes the profile take up the entire width of the topbar, which is not what you want. Instead, you should use margin-left: auto; to push the profile to the right while keeping it within the flow of the flex container.
+
+❌ Mistake 3 — Hover Selector
+You wrote:
+.menu  :hover {
+                 color: red;
+             }
+Notice the space before :hover.
+That selects:
+ ANY hovered element inside .menu
+  Correct version:
+   .menu a:hover {
+  color: red;
+}
+No space before :hover.
+
+
+Important Flexbox Concept You Just Learned
+margin-left: auto;
+Means:
+Push this item as far right as possible.
+-->

@@ -1,0 +1,75 @@
+<!-- Flexbox Fundamentals
+ flexbox works on parent container and its direct children
+ //flex box is one-dimensional layout model (either row or column)
+ display:flex; (default: row)
+  //default direction is row but we can change it to column
+    flex-direction:row; (default)
+    flex-direction:column;
+
+  //key properties for flex container
+    justify-content; (align items along the main axis)
+    align-items; (align items along the cross axis)
+    flex-wrap; (wrap items to next line if they exceed the container width)
+    flex-direction; (row or column)
+    gap; (space between items)
+    
+                //justify-content values
+                    justify-content:flex-start; (default)
+                    justify-content:flex-end;
+                    justify-content:center;
+                    justify-content:space-between;
+                    justify-content:space-around;
+
+                    //align-items values
+                    align-items:flex-start; (default)
+                    align-items:flex-end;
+                    align-items:center;
+                    align-items:stretch; (default)
+
+                    //flex-wrap values
+                    flex-wrap:nowrap; (default)
+                    flex-wrap:wrap;
+
+                    //flex-direction values
+                    flex-direction:row; (default)
+                    flex-direction:column;
+
+                    //gap values
+                    gap:10px; (example)
+
+                    Lets build a real topbar using flexbox to understand these properties better
+-->
+
+<!DOCTYPE html>
+
+<html>
+    <header>
+        <title>Flexbox Fundamentals</title>
+        <style>
+            .topbar {
+                display:flex;
+                background-color: lightblue;
+                padding: 0 20px;
+                justify-content:space-between;
+                align-items:center;
+                gap: 100px;
+                height: 60px;
+            }
+            menu {
+                display:flex;
+                gap: 20px;
+            }
+        </style>
+         <div class="topbar">
+            <div class="logo">ddd</div>
+            <nav class="menu">
+                <a href="#">Home</a>
+                <a href="#">User</a>
+                <a href="#">Settings</a>
+            </nav>
+        </div>
+    </header>
+    <body>
+       
+    </body>
+</html>

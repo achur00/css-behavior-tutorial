@@ -1,0 +1,47 @@
+<htm>
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Box Model Assignment 1</title>
+        <style>
+            *{
+                box-sizing: border-box;
+            }
+            .box1 {
+                width: 200px;
+                padding: 20px;
+                border: 10px solid black;
+           
+            }
+            .box2 {
+                width: 200px;
+                border: 10px solid black;
+           
+            }
+        </style>
+    </head>
+    <body>
+        <div class="box1">Hello box1</div>
+        <div class="box2">Hello box2</div>
+        <!-- question why do they look different (or not)?
+         My answer: They are different because box 1 has as padding  which create space inside the box 
+         and box2 do not -->
+    </body>
+</htm>
+
+
+<!-- correction 
+ 
+here’s the deeper explanation you must understandnabout box-sizing: border-box:
+
+The total visible width of BOTH boxes is:200px
+Even though .box1 has padding.
+Why?
+width = content + padding + border
+
+If you remove box-sizing: border-box, then:
+
+box1 becomes wider than box2
+
+because padding and border are added outside width
+-->

@@ -1,0 +1,161 @@
+
+<!--Mini Challenge
+
+Create:
+
+Fixed topbar (60px height)
+
+Sidebar (250px width)
+
+Main content
+
+Use Flexbox only
+
+Add:
+
+Sidebar items stacked vertically
+
+Hover effect
+
+Main area takes remaining space
+
+Page height fills screen
+
+Do not use Grid yet.  -->
+
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Milestone Challenge</title>
+        <style>
+            .topbar {
+                display:flex;
+                position: fixed;    
+                background:lightblue;
+                width: 100%;
+                height: 60px;
+                /* justify-content: flex-end; */
+            }
+            .logo {
+                display:flex;
+                /* align-items: center;
+                padding-right:10px; */
+            }
+            .menu {
+                display:flex;
+                justify-content: flex-start;
+                gap:20px;
+                padding:10px;
+            }
+            .profile {
+                display:flex;
+               align-items: center;
+               margin-left: auto;
+               padding-right:20px;
+            }
+            .layout {
+                display:flex;
+                height: calc(100vh - 60px); /* assuming we have a header of 60px height */
+            }
+            .sidebar{
+                 background-color: cadetblue;
+                 width:250px;
+                 height: 100%;
+                 padding:20px;
+            }
+            .content-area {
+                flex:1;
+                display:flex;
+               padding:50px;
+            }
+            a {
+                text-decoration:none;
+                color:black;
+            }
+            .menu a:hover {
+                color: rgb(0, 123, 255);
+            }
+            .sidebar a:hover {
+                color: white;
+            }
+            .profile a:hover {
+                color:rgb(0, 123, 255);
+            }
+        </style>
+    </head>
+    <body>
+        <header class="topbar">
+            <!-- <div class="logo">logo</div> -->
+            <nav class="menu">
+                <a href="#"><p>logo</p></a>
+                <a href="#"><p>Notifications</p></a>
+            </nav>
+            <div class="profile">
+                <a href="#"><p>Profile</p></a>
+            </div>  
+        </header>
+        <div class="layout">
+            <div class="sidebar">
+                 <a href="#"><p>Dashboard</p></a>
+                <a href="#"><p>menu-1</p></a>
+                <a href="#"><p>menu-2</p></a>
+                <a href="#"><p>Settings</p></a>
+             </div>
+             <div class="content-area">
+                <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Ducimus nam, omnis itaque repudiandae quisquam esse corrupti! Velit corrupti delectus veniam doloribus consequatur illum totam soluta sunt! Impedit nobis eos cum?</p>
+            </div>
+        </div>
+    </body>
+</html>
+<!-- corrections
+ ❌ Issue 1 — Content Hidden Behind Fixed Header
+ content-area is hidden behind the fixed to bar, of course you tried to fix it by adding padding to the content area but the better solution is to add padding-top to the layout instead of the content area(remember top-bar is now fixed) because if we add padding to the content area it will create extra space at the bottom of the page but if we add padding to the layout it will push the entire layout down and solve the problem without creating extra space at the bottom of the page. also note tht this solution might pose a problem if top properties is not used together with the position:fixed
+ i.e The correct .topbar should be:
+    .topbar {
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 60px;
+
+
+
+
+    ❌ Issue 2 — <a><p></p></a> Is Unnecessary
+    You wrote:
+        <a href="#"><p>Dashboard</p></a>
+    This is not good structure.
+
+    better:
+    <a href="#">Dashboard</a>
+
+    Because:
+    <a> is already inline
+    <p> is block
+    Nesting block inside inline can create layout quirks
+
+
+
+
+    ❌ Issue 3 — Sidebar Items Not Structured with Flex Column    
+        Add:
+        .topbar {
+                    align-items: center;
+                    padding: 0 20px;
+                }
+    Otherwise content may not be vertically aligned.
+
+
+
+
+    ❌ Issue 5 — No body { margin: 0; }
+        Browsers add default margin.
+        Always reset it:
+
+body {
+        margin: 0;
+        font-family: Arial, sans-serif;
+    }
+
+    
+  -->
